@@ -1,0 +1,120 @@
+/* TABLE WRAPPER */
+.admin-reports-table-shell {
+  width: 100%;
+  max-width: 1400px;
+  margin: 32px auto 0;
+}
+
+/* TABLE */
+.admin-reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
+
+/* HEADERS */
+.admin-reports-table thead tr {
+  background: #f3f4f6;
+}
+
+.admin-reports-table th {
+  padding: 18px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+  text-align: center;
+}
+
+/* BODY */
+.admin-reports-table td {
+  padding: 14px 20px;
+  font-size: 15px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.admin-reports-table tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.admin-reports-table tbody tr:hover {
+  background: #eef2ff;
+}
+
+/* STATUS PILL */
+.report-status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  width: 120px;
+}
+
+.report-status-pill--pending {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.report-status-pill--in-progress {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.report-status-pill--resolved {
+  background: #d1fae5;
+  color: #047857;
+}
+
+/* ACTION BUTTONS */
+.admin-report-actions-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-report-btn {
+  flex: 1;
+  max-width: 140px;
+  padding: 6px 16px;
+  border-radius: 6px;
+  border: none;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, box-shadow 0.15s ease, transform 0.08s ease;
+}
+
+.admin-report-btn--secondary {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.admin-report-btn--secondary:hover {
+  background: #d1d5db;
+  box-shadow: 0 3px 10px rgba(148, 163, 184, 0.4);
+}
+
+.admin-report-btn--primary {
+  background: rgba(0, 169, 179, 0.18);
+  color: #008c95;
+}
+
+.admin-report-btn--start {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.admin-report-btn--primary:hover {
+  background: rgba(0, 169, 179, 0.28);
+  box-shadow: 0 3px 10px rgba(0, 140, 149, 0.35);
+}

@@ -1,0 +1,467 @@
+/* Overlay */
+.report-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+}
+
+.report-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* Card */
+.report-modal-card {
+  position: relative;
+  z-index: 80;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 24px 24px 20px;
+  width: min(560px, 95vw);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* Header */
+.report-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.report-modal-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.report-close-btn {
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+/* Form body */
+.report-modal-body {
+  margin-top: 4px;
+}
+
+/* Generic field spacing */
+.report-field {
+  margin-bottom: 20px;
+}
+
+/* Select pill */
+.report-select-wrapper {
+  position: relative;
+}
+
+.report-select {
+  width: 100%;
+  height: 52px;
+  border-radius: 999px;
+  border: 2px solid #00a8a8;
+  padding: 0 44px 0 18px;
+  font-size: 15px;
+  appearance: none;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+.report-select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 168, 168, 0.2);
+}
+
+.report-select-arrow {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #555;
+  pointer-events: none;
+}
+
+.styled-dropdown option {
+  background-color: #ffffff;
+  color: #333;
+}
+
+.styled-dropdown {
+  border: 2px solid #00a8a8;
+  padding-right: 42px;
+  background-color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Label */
+.report-label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+/* Textarea */
+.report-textarea-wrapper {
+  position: relative;
+}
+
+.report-textarea {
+  width: 100%;
+  min-height: 220px;
+  border-radius: 12px;
+  border: 2px solid #00a8a8;
+  padding: 14px 44px 14px 16px;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.report-textarea::placeholder {
+  color: #b3b3b3;
+}
+
+.report-textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 168, 168, 0.2);
+}
+
+/* Paperclip button */
+.report-attach-btn {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Footer container */
+.report-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Secondary button (Cancel) */
+.report-btn-secondary {
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease,
+    transform 0.1s ease;
+}
+
+.report-btn-secondary:hover {
+  background: #f3f4f6;
+
+  border-color: #9ca3af;
+}
+
+.report-btn-secondary:active {
+  transform: translateY(1px);
+}
+
+/* Primary button (Submit) */
+.report-btn-primary {
+  padding: 10px 26px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #0099a4, #00b3b8);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease;
+}
+
+.report-btn-primary:hover {
+  background: linear-gradient(135deg, #00808a, #00a0a5);
+  box-shadow: 0 10px 22px rgba(0, 153, 164, 0.4);
+}
+
+.report-btn-primary:active {
+  transform: translateY(1px);
+  box-shadow: 0 4px 12px rgba(0, 153, 164, 0.3);
+}
+
+/* Attach button */
+.report-attach-btn {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  color: #555;
+}
+
+.report-attach-btn:hover {
+  color: #00a8a8;
+}
+
+/* File preview */
+.report-file-preview {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: #f6f6f6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #e0e0e0;
+}
+
+.remove-file-btn {
+  background: transparent;
+  margin-top: 3px;
+  border: none;
+  cursor: pointer;
+  color: #444;
+  font-size: 14px;
+}
+
+/* ================= ADMIN REPORT DETAILS (READ-ONLY) ================= */
+
+.admin-report-card {
+  padding-top: 22px;
+}
+
+.admin-report-details-body {
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Category pill under the header */
+.admin-report-category-pill {
+  width: 100%;
+  border-radius: 999px;
+  border: 2px solid #00a8a8;
+  padding: 10px 18px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Guest / Host row */
+.admin-report-parties {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.admin-report-party {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admin-report-party-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.admin-report-party-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-report-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.admin-report-party-name {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* What happened box */
+.admin-report-text-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.admin-report-text-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.admin-report-textbox {
+  border-radius: 12px;
+  border: 2px solid #00a8a8;
+  min-height: 180px;
+  padding: 12px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #111827;
+  white-space: pre-wrap;
+  background: #ffffff;
+}
+
+.report-parties-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 16px 0 12px;
+}
+
+.report-party {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.report-party--guest {
+  align-items: flex-start;
+}
+
+.report-party--host {
+  align-items: flex-end;
+}
+
+.report-party-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.report-party-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.report-party-name {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.report-avatar-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-weight: 600;
+  font-size: 16px;
+  color: #374151;
+}
+
+.report-avatar-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===========================
+   Phones & tablets
+   =========================== */
+@media (max-width: 1024px) {
+  .report-modal {
+    align-items: stretch;
+    justify-content: center;
+    font-family: "Poppins", system-ui, sans-serif;
+  }
+
+  .report-modal-card {
+    width: 100%;
+    max-width: none;
+    height: 100vh;
+    border-radius: 0;
+    padding: 16px 16px 20px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .report-modal-header {
+    margin-bottom: 12px;
+  }
+
+  .report-modal-header h2 {
+    font-size: 20px;
+  }
+
+  .report-modal-body {
+    flex: 1;
+    overflow-y: auto;
+  }
+
+  .report-field {
+    margin-bottom: 14px;
+  }
+
+  .report-textarea {
+    min-height: 160px;
+  }
+
+  .report-footer {
+    margin-top: auto;
+    padding-top: 12px;
+  }
+}
+
+/* Tablets */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .report-modal-card {
+    padding: 20px 24px 24px;
+  }
+
+  .report-modal-header h2 {
+    font-size: 22px;
+  }
+
+  .report-label {
+    font-size: 15px;
+  }
+
+  .report-select {
+    font-size: 15px;
+    height: 54px;
+  }
+
+  .report-textarea {
+    font-size: 15px;
+  }
+
+  .report-btn-secondary,
+  .report-btn-primary {
+    font-size: 15px;
+  }
+}

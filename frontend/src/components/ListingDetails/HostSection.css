@@ -1,0 +1,200 @@
+.host-section {
+  max-width: 1500px;
+  margin: 20px auto 0;
+  padding: 0 20px 40px;
+  font-family: inherit;
+}
+
+.host-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+/* Top row */
+.host-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Avatar + name */
+.host-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.host-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 999px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.host-info-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.host-name {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.host-joined {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Rating + reviews */
+.host-stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.host-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.host-star-icon {
+  color: #00b3b8;
+  font-size: 16px;
+}
+
+.host-divider {
+  width: 1px;
+  height: 18px;
+  background: #d4d4d4;
+}
+
+.host-reviews-link {
+  border: none;
+  background: transparent;
+  text-decoration: underline;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* About */
+.host-about-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.host-about {
+  font-size: 15px;
+  color: #111;
+  max-width: 700px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* Contact host button */
+.host-contact-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.host-contact-btn {
+  padding: 10px 26px;
+  border-radius: 10px;
+  border: 1px solid #111827;
+  background: white;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, box-shadow 0.15s ease, transform 0.1s ease;
+}
+
+.host-contact-btn:hover {
+  background: #f5f5f5;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  transform: translateY(-1px);
+}
+
+.host-contact-btn:active {
+  transform: translateY(0);
+}
+
+/* ======================================
+   PHONES 
+   ====================================== */
+@media (max-width: 640px) {
+  .host-section {
+    margin: 16px auto 0;
+    padding: 0 16px 24px;
+  }
+
+  .host-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .host-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .host-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .host-avatar {
+    width: 64px;
+    height: 64px;
+  }
+
+  .host-name {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .host-joined {
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .host-stats {
+    margin-top: 4px;
+    gap: 8px;
+  }
+
+  .host-rating span {
+    font-size: 13px;
+  }
+
+  .host-reviews-link {
+    font-size: 13px;
+  }
+
+  .host-about-wrapper {
+    margin-top: 12px;
+    padding: 0 4px;
+  }
+
+  .host-about {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .host-contact-wrapper {
+    margin-top: 16px;
+  }
+
+  .host-contact-btn {
+    width: 100%;
+    max-width: 320px;
+    font-size: 14px;
+    padding: 10px 18px;
+  }
+}

@@ -1,0 +1,118 @@
+:root {
+  --black: rgba(0, 0, 0, 1);
+  --main: #0099a4;
+  --teal-dark: #007b8f;
+  --gray-bg: #f9fafb;
+  --gray-font: #4b5563;
+}
+
+.support-page {
+  min-height: calc(100vh - 160px);
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  padding-top: 80px;
+}
+
+/* ---------------- HERO ---------------- */
+
+.support-hero {
+  max-width: 1120px;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  padding: 0 24px 12px 24px;
+  justify-content: center;
+  align-items: center;
+}
+
+.support-hero-title {
+  font-size: clamp(28px, 3vw, 34px);
+  text-align: center;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 10px;
+}
+
+.support-hero-subtitle {
+    text-align: center;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--gray-font);
+  max-width: 680px;
+}
+
+/* ---------------- GRID ---------------- */
+
+.support-grid {
+  max-width: 1120px;
+  margin: 20px auto 60px auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* ---------------- SECTIONS ---------------- */
+
+.support-section {
+  background: var(--gray-bg);
+  border-radius: 16px;
+  padding: 26px 26px 24px 26px;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+}
+
+.support-section-wide {
+  grid-column: 1 / -1;
+}
+
+.support-section-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 12px;
+}
+
+.support-section-text {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--gray-font);
+  margin-bottom: 10px;
+}
+
+.support-section-text:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------------- PAYMENTS CARD ---------------- */
+
+.support-payments-card {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.support-payments-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 10px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media (max-width: 900px) {
+  .support-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .support-page {
+    padding-top: 90px;
+  }
+}
+
+@media (max-width: 600px) {
+  .support-section {
+    padding: 20px 18px;
+  }
+}

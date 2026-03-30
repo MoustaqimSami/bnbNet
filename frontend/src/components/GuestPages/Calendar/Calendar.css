@@ -1,0 +1,323 @@
+.calendarModalBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.calendarModal {
+  background: #ffffff;
+  border-radius: 24px;
+  max-width: 700px;
+  width: 95%;
+  padding: 24px 28px 20px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.35);
+  font-family: "Poppins", sans-serif;
+}
+
+/* HEADER */
+.calendarHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 24px;
+}
+
+.calendarHeaderLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.calendarTitle {
+  font-size: 28px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.calendarSubtitle {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.calendarHeaderRight {
+  display: flex;
+  gap: 12px;
+}
+
+.calendarInputPill {
+  position: relative;
+  min-width: 190px;
+  height: fit-content;
+  border-radius: 12px;
+  border: 2px solid #111827;
+  padding: 6px 36px 6px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.calendarInputLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.calendarInputValue {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.calendarClearButton {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* BODY */
+.calendarBody {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 28px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.calendarNavButton {
+  border: none;
+  background: #ffffff;
+  cursor: pointer;
+  font-size: 16px;
+  height: 32px;
+  width: 32px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111827;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.16);
+  transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.calendarNavButton:hover {
+  background: #f3f4f6;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.22);
+}
+
+.calendarNavButton:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.18);
+}
+
+
+/* MONTH */
+.calendarMonth {
+  width: 320px;
+}
+
+.calendarMonthHeader {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.calendarWeekHeader {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.calendarWeekDay {
+  text-align: center;
+}
+
+.calendarGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px 4px;
+}
+
+.calendarCell {
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calendarCell.empty {
+  pointer-events: none;
+}
+
+.dayCell {
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  color: #111827;
+  position: relative;
+}
+
+/* Selected range styling */
+.dayCell.inRange {
+  background: #e5e7eb;
+  border-radius: 999px;
+}
+
+.dayCell.selectedEdge {
+  background: #0099a4;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.dayCell.start.inRange,
+.dayCell.end.inRange {
+  background: #0099a4;
+}
+
+.dayCell:not(.disabledDay):hover {
+  background: #f3f4f6;
+}
+
+/* FOOTER */
+.calendarFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+/* Secondary: Clear Dates */
+.calendarSecondaryButton {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.calendarSecondaryButton:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.calendarSecondaryButton:active {
+  transform: translateY(1px);
+}
+
+/* Primary: Close */
+.calendarPrimaryButton {
+  padding: 9px 22px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #0099a4, #00b3b8);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease;
+}
+
+.calendarPrimaryButton:hover {
+  background: linear-gradient(135deg, #00808a, #00a0a5);
+  box-shadow: 0 10px 22px rgba(0, 153, 164, 0.4);
+}
+
+.calendarPrimaryButton:active {
+  transform: translateY(1px);
+  box-shadow: 0 4px 12px rgba(0, 153, 164, 0.3);
+}
+
+
+.dayCell.disabledDay {
+  color: #d1d5db;
+  cursor: not-allowed;
+  background: transparent;
+  text-decoration: line-through;
+}
+
+.dayCell.disabledDay.inRange,
+.dayCell.disabledDay.selectedEdge {
+  background: transparent;
+  color: #d1d5db;
+  text-decoration: line-through;
+}
+
+@media (max-width: 900px) {
+  div.calendarModal {
+    padding: 18px 16px 16px;
+    max-width: 480px;
+    width: 95%;
+  }
+
+  div.calendarHeader {
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .calendarHeaderRight {
+    flex-wrap: wrap;
+  }
+
+  .calendarBody {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .calendarMonth {
+    width: 100%;
+    max-width: 340px;
+  }
+}
+
+@media (max-width: 500px) {
+  div.calendarModal {
+    padding: 18px 16px 16px;
+    max-width: 480px;
+    width: 95%;
+  }
+
+  div.calendarHeader {
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .calendarHeaderRight {
+    flex-wrap: nowrap;
+  }
+
+  .calendarBody {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .calendarMonth {
+    width: 100%;
+    max-width: 340px;
+  }
+}

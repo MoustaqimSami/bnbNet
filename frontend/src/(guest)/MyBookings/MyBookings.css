@@ -1,0 +1,351 @@
+
+.bookings-hero-shell {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 40px 0 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.home-hero-shell.bookings-hero-shell {
+  position: relative;
+  z-index: 2;
+}
+
+.search-results-wrapper.bookings-results-wrapper {
+  margin-top: 0;
+  padding-top: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.search-results-wrapper.bookings-results-wrapper {
+  margin-top: 16px;
+}
+
+
+
+.bookings-heading {
+  font-size: 30px;
+  padding-top: 40px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.bookings-tabs {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px;
+  gap: 6px;
+
+  background: #f2f4f7;
+  border-radius: 50px;
+  border: 1px solid #e2e5e9;
+
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.bookings-tab {
+  padding: 8px 22px;
+  min-width: 150px;
+
+  border-radius: 40px;
+  border: none;
+  background: transparent;
+
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease,
+    transform 0.12s ease;
+}
+
+.bookings-tab:hover {
+  background: #e8eaee;
+  transform: translateY(-1px);
+}
+
+.bookings-tab--active {
+  background: #ffffff;
+  color: #0f172a !important;
+
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.15), 0 1px 2px rgba(0, 0, 0, 0.08);
+
+  transform: translateY(-1px);
+}
+
+.bookings-results-wrapper {
+  margin-top: 0.75rem;
+  width: 100%;
+  padding-bottom: 40px;
+}
+
+.search-empty-state {
+  padding: 60px 60px;
+  text-align: center;
+  max-width: 1165px;
+  margin: 0 auto;
+}
+
+.search-empty-state h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #374151;
+  font-family: "Poppins", sans-serif;
+}
+
+.search-empty-state p {
+  font-size: 14px;
+  color: #6b7280;
+  font-family: "Poppins", sans-serif;
+}
+
+@media (max-width: 1024px) {
+  .bookings-hero-shell {
+    padding: 2.5rem 0 1.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .bookings-hero-shell {
+    padding: 2rem 1rem 1rem;
+  }
+
+  .bookings-results-wrapper {
+    padding-bottom: 32px;
+  }
+
+  .bookings-tabs {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .bookings-tab {
+    min-width: 120px;
+  }
+}
+
+.booking-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.booking-modal {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.25),
+    0 0 0 1px rgba(226, 232, 240, 0.8);
+  padding: 22px 24px 20px;
+  width: 90%;
+  max-width: 500px;
+  font-family: "Poppins", sans-serif;
+}
+
+.booking-modal-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0 0 8px;
+}
+
+.booking-modal-text {
+  font-size: 14px;
+  color: #4b5563;
+  margin: 0;
+}
+
+.booking-modal-listing {
+  font-weight: 600;
+  color: #111827;
+}
+
+.booking-modal-dates {
+  font-weight: 900;
+}
+
+.booking-modal-error {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #b91c1c;
+}
+
+.booking-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.booking-modal-btn {
+  border-radius: 999px;
+  border: none;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.06s ease, box-shadow 0.15s ease;
+}
+
+.booking-modal-btn:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.booking-modal-btn--secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.booking-modal-btn--secondary:hover:not(:disabled) {
+  background: #d4d4d8;
+}
+
+.booking-modal-btn--danger {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.booking-modal-btn--danger:hover:not(:disabled) {
+  background: #fecaca;
+}
+
+.booking-toast {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 2200;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px 10px 12px;
+  background: #ffffff;
+  border-radius: 999px;
+  box-shadow:
+    0 18px 45px rgba(15, 23, 42, 0.28),
+    0 0 0 1px rgba(226, 232, 240, 0.9);
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.booking-toast-icon-wrap {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: #ecfeff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.booking-toast-icon {
+  font-size: 20px;
+  color: #00a8a8;
+}
+
+.booking-toast-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.booking-toast-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.booking-toast-message {
+  margin: 0;
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.booking-toast-close {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0 2px 0 4px;
+  font-size: 16px;
+  line-height: 1;
+  color: #9ca3af;
+  transition: color 0.15s ease, transform 0.08s ease;
+}
+
+.booking-toast-close:hover {
+  color: #4b5563;
+  transform: scale(1.05);
+}
+
+@media (max-width: 1024px) {
+  .bookings-hero-shell {
+    padding: 2.5rem 1.5rem 1.25rem;
+  }
+
+  .bookings-tabs {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .bookings-hero-shell {
+    padding: 2rem 1rem 1.25rem;
+  }
+
+  .bookings-heading {
+    font-size: 24px;
+  }
+
+  .bookings-results-wrapper {
+    padding-bottom: 32px;
+  }
+
+  .bookings-tabs {
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .bookings-tab {
+    min-width: 130px;
+    font-size: 13px;
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bookings-hero-shell {
+    padding-top: 1.75rem;
+    padding-bottom: 1rem;
+  }
+
+  .bookings-tabs {
+    width: 100%;
+  }
+
+  .bookings-tab {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+  }
+
+  .search-empty-state {
+    padding: 40px 20px;
+  }
+}
+

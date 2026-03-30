@@ -1,0 +1,332 @@
+.reviews-section {
+  max-width: 1500px;
+  margin: 40px auto 0;
+  padding: 0 20px 40px;
+}
+
+/* Header – same as before */
+.reviews-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.reviews-header-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.reviews-star-icon {
+  color: #00b3b8;
+  font-size: 22px;
+}
+
+.reviews-score {
+  font-weight: 600;
+}
+
+.reviews-divider {
+  width: 1px;
+  height: 18px;
+  background: #d4d4d4;
+}
+
+.reviews-count {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Slider wrapper with arrows */
+.reviews-slider-wrapper {
+  position: relative;
+  margin-top: 24px;
+}
+
+/* Scrollable row */
+.reviews-slider {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 50px;
+  cursor: grab;
+}
+
+.reviews-slider:active {
+  cursor: grabbing;
+}
+
+/* Hide scrollbar visually */
+.reviews-slider::-webkit-scrollbar {
+  height: 0;
+}
+.reviews-slider {
+  scrollbar-width: none;
+}
+.reviews-slider::-webkit-scrollbar-track,
+.reviews-slider::-webkit-scrollbar-thumb {
+  display: none;
+}
+
+/* Cards */
+.review-card {
+  flex: 0 0 430px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 22px 26px 18px;
+  box-shadow: 0 21px 46px rgba(0, 0, 0, 0.1);
+}
+
+.review-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.review-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.review-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.review-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.review-rating {
+  display: flex;
+  gap: 4px;
+}
+
+.review-star {
+  font-size: 16px;
+  color: #d1d5db;
+}
+
+.review-star-filled {
+  color: #00b3b8;
+}
+
+.review-comment {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #111827;
+  margin-top: 4px;
+}
+
+.review-date {
+  display: block;
+  margin-top: 10px;
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+/* Arrow buttons */
+.reviews-scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #111827;
+  z-index: 5;
+  transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.reviews-scroll-btn.left {
+  left: -12px;
+}
+
+.reviews-scroll-btn.right {
+  right: -12px;
+}
+
+.reviews-scroll-btn:hover {
+  background: #f3f4f6;
+  transform: translateY(-50%) translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+}
+
+.reviews-scroll-btn:active {
+  transform: translateY(-50%);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+}
+
+/* Show all button */
+.reviews-show-all-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.reviews-show-all-btn {
+  margin-top: -40px;
+  margin-bottom: 0px;
+  padding: 8px 22px;
+  border-radius: 8px;
+  border: 1px solid #111827;
+  background: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.reviews-show-all-btn:hover {
+  background: #f5f5f5;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-1px);
+}
+
+.reviews-show-all-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .review-card {
+    flex: 0 0 80%;
+  }
+
+  .reviews-scroll-btn.left {
+    left: 0;
+  }
+  .reviews-scroll-btn.right {
+    right: 0;
+  }
+}
+
+/* ======================================
+   PHONES
+   ====================================== */
+@media (max-width: 640px) {
+  .reviews-section {
+    max-width: 100%;
+    margin: 24px auto 0;
+    padding: 0 16px 28px;
+  }
+
+  .reviews-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    font-size: 16px;
+  }
+
+  .reviews-star-icon {
+    font-size: 18px;
+  }
+
+  .reviews-score {
+    font-size: 16px;
+  }
+
+  .reviews-divider {
+    height: 16px;
+  }
+
+  .reviews-count {
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .reviews-slider-wrapper {
+    margin-top: 16px;
+  }
+
+  .reviews-slider {
+    gap: 16px;
+    padding-bottom: 24px;
+  }
+
+  .review-card {
+    flex: 0 0 88%;
+    padding: 16px 16px 14px;
+    border-radius: 20px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+  }
+
+  .review-card-header {
+    margin-bottom: 6px;
+  }
+
+  .review-avatar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .review-name {
+    font-size: 13px;
+  }
+
+  .review-rating {
+    gap: 2px;
+  }
+
+  .review-star {
+    font-size: 14px;
+  }
+
+  .review-comment {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 4px;
+  }
+
+  .review-date {
+    margin-top: 8px;
+    font-size: 11px;
+  }
+
+  .reviews-scroll-btn {
+    width: 28px;
+    height: 28px;
+    top: 45%;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.16);
+  }
+
+  .reviews-scroll-btn.left {
+    left: 4px;
+  }
+
+  .reviews-scroll-btn.right {
+    right: 4px;
+  }
+
+  .reviews-show-all-wrapper {
+    margin-top: 8px;
+  }
+
+  .reviews-show-all-btn {
+    width: 100%;
+    max-width: 320px;
+    font-size: 14px;
+    padding: 10px 18px;
+    margin-top: 12px;
+  }
+
+  .reviews-show-all-wrapper {
+    display: flex;
+    justify-content: center;
+  }
+}

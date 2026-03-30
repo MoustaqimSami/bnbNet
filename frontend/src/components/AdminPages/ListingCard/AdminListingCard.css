@@ -1,0 +1,184 @@
+.admin-listing-card {
+  cursor: pointer;
+}
+
+.admin-listing-footer {
+  align-items: flex-start;
+}
+
+.admin-listing-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  min-width: 190px;
+}
+
+.admin-listing-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.admin-listing-action-row {
+  display: flex;
+  gap: 8px;
+}
+
+.admin-listing-pill {
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: 13px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, transform 0.08s ease, box-shadow 0.15s ease;
+}
+
+.admin-listing-pill--delete {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.admin-listing-pill--delete:hover {
+  background: #fecaca;
+}
+
+.admin-listing-pill--hide {
+  background: #e5e7eb;
+  color: #4b5563;
+}
+
+.admin-listing-pill--hide:hover {
+  background: #d1d5db;
+}
+
+.admin-listing-msg-btn {
+  margin-top: 4px;
+  border-radius: 999px;
+  padding: 6px 18px;
+  border: none;
+  background: #00a9b3;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.08s ease, box-shadow 0.15s ease;
+}
+
+.admin-listing-msg-btn:hover {
+  background: #00909a;
+  box-shadow: 0 8px 20px rgba(0, 144, 154, 0.35);
+  transform: translateY(-1px);
+}
+
+.admin-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 16px;
+}
+
+.admin-card-actions.admin-booking-actions {
+  max-width: 230px;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.admin-card-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  background: #ffffff;
+  transition: background 0.15s ease, border-color 0.15s ease,
+    box-shadow 0.15s ease, transform 0.08s ease;
+  white-space: nowrap;
+}
+
+.admin-card-btn-icon {
+  font-size: 15px;
+}
+
+.admin-card-btn--message {
+  border-color: #0099a4;
+  color: #0099a4;
+}
+
+.admin-card-btn--message:hover {
+  background: #e0f6f7;
+  box-shadow: 0 2px 8px rgba(0, 153, 164, 0.25);
+  transform: translateY(-1px);
+}
+
+.admin-card-btn--delete {
+  border-color: #e11d48;
+  color: #b91c1c;
+}
+
+.admin-card-btn--delete:hover {
+  background: #fee2e2;
+  box-shadow: 0 2px 8px rgba(225, 29, 72, 0.25);
+  transform: translateY(-1px);
+}
+
+/* ACTION SECTION */
+.admin-booking-actions {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.admin-booking-pill {
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+}
+
+.admin-booking-pill--cancel {
+  background: #fee2e2;
+  color: #b91c1c;
+  transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.admin-booking-pill--cancel:hover {
+  background: #fecaca;
+  box-shadow: 0 3px 8px rgba(185, 28, 28, 0.25);
+}
+
+.admin-booking-pill--host {
+  background: rgba(0, 169, 179, 0.18);
+  color: #008c95;
+  transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.admin-booking-pill--host:hover {
+  background: rgba(0, 169, 179, 0.28);
+  box-shadow: 0 3px 8px rgba(0, 140, 149, 0.25);
+}
+
+.admin-booking-pill--guest {
+  background: #fdecc8;
+  color: #a77000;
+  transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.admin-booking-pill--guest:hover {
+  background: #fcdca6;
+  box-shadow: 0 3px 8px rgba(167, 112, 0, 0.25);
+}

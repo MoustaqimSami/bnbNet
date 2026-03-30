@@ -1,0 +1,26 @@
+services:
+  backend:
+    build: ./backend
+    env_file: .env
+    environment:
+      - PORT=${PORT}
+      - DB_HOST=${DB_HOST}
+      - DB_PORT=${DB_PORT}
+      - DB_USER=${DB_USER}
+      - DB_PASSWORD=${DB_PASSWORD}
+      - DB_NAME=${DB_NAME}
+      - MYSQL_SSL_CA=${MYSQL_SSL_CA}
+    volumes:
+      - ./backend/certs/ca.pem:/certs/ca.pem:ro
+    ports:
+      - "${PORT}:${PORT}"
+
+  frontend:
+    build: ./frontend
+    env_file: .env
+    environment:
+      - VITE_API_BASE=${VITE_API_BASE}
+    depends_on:
+      - backend
+    ports:
+      - "5173:5173"

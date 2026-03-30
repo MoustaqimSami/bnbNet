@@ -1,0 +1,169 @@
+:root {
+  --black: rgba(0, 0, 0, 1);
+  --main: #0099a4;
+  --teal-dark: #007b8f;
+  --gray-bg: #f9fafb;
+  --gray-font: #4b5563;
+}
+
+.app-footer-section {
+  width: 100%;
+  background: var(--gray-bg);
+  border-top: 3px solid var(--teal-dark);
+  display: flex;
+  flex-direction: column;
+  margin-top: 24px;
+}
+
+.app-footer-inner {
+  max-width: 1450px;
+  margin: 0 auto;
+  width: 100%;
+  background: var(--gray-bg);
+  padding: 16px 32px 24px 32px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.app-footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.app-footer-heading {
+  color: var(--black);
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 6px 0;
+  line-height: 24px;
+}
+
+.app-footer-link {
+  color: var(--gray-font);
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.app-footer-link:hover {
+  color: var(--teal-dark);
+}
+
+.app-footer-link.as-text {
+  cursor: default;
+}
+
+/* Payments section */
+.app-footer-payments {
+  margin-top: 22px;
+}
+
+.payment-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.pay-chip {
+  background: #fff;
+  border-radius: 10px;
+  padding: 6px 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: inline-flex;
+  align-items: center;
+}
+
+.pay-img {
+  width: 54px;
+  height: auto;
+  display: block;
+}
+
+/* Bottom strip */
+.app-footer-bottom {
+  background: #008c99;
+  color: #fff;
+  text-align: center;
+  font-weight: 400;
+  letter-spacing: 0.2px;
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.footer-support-btn-wrapper {
+  margin-top: 4px;
+}
+
+.footer-support-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--main);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-top: 6px;
+}
+
+.footer-support-btn:hover {
+  background: var(--teal-dark);
+}
+
+.footer-support-icon {
+  font-size: 16px;
+  margin-top: 1px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .app-footer-inner {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .app-footer-inner {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 20px 16px;
+  }
+
+  .pay-img {
+    width: 48px;
+  }
+}
+
+/* --- Admin footer strip --- */
+
+.admin-footer-strip {
+  width: 100%;
+  height: 36px;
+  background: var(--main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.admin-footer-text {
+  color: #f9fafb;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.01em;
+}
+
+/* Phones + tablets: hide footer entirely to match bottom navbar layout */
+@media (max-width: 1024px) {
+  .app-footer-section,
+  .admin-footer-strip {
+    display: none;
+  }
+}

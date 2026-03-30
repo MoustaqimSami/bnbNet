@@ -1,0 +1,15 @@
+:root {
+  --gray-font-light: rgba(137, 137, 137, 1);
+  --main: rgba(0, 153, 164, 1);
+  --main-14-font-family: "Inter", Helvetica;
+  --main-14-font-size: 14px;
+  --main-14-font-style: normal;
+  --main-14-font-weight: 400;
+  --main-14-letter-spacing: 0px;
+  --main-14-line-height: 20px;
+  --muted: rgba(217, 217, 217, 1);
+  --variable-collection-black: rgba(0, 0, 0, 1);
+  --variable-collection-gray-BG: rgba(249, 250, 251, 1);
+  --variable-collection-gray-font: rgba(75, 85, 99, 1);
+  --variable-collection-gues-message: rgba(244, 185, 23, 0.2);
+}

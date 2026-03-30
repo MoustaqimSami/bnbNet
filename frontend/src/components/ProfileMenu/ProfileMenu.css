@@ -1,0 +1,122 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --teal: #008c99;
+  --teal-dark: #007b8f;
+  --gray-divider: #e5e7eb;
+  --danger: #ca7272;
+}
+
+.menu-dropdown,
+.menu-dropdown * {
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+/* Desktop / default: anchored under avatar */
+.menu-dropdown {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  z-index: 3000; /* make sure it's above page content and navbar */
+}
+
+.menu-card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.12);
+  padding: 10px 20px;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu-arrow {
+  position: absolute;
+  top: -7px;
+  right: 18px;
+  width: 0;
+  height: 0;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-bottom: 7px solid #ffffff;
+  filter: drop-shadow(0 -1px 1px rgba(0, 0, 0, 0.08));
+}
+
+.menu-divider {
+  height: 1px;
+  width: 100%;
+  background-color: var(--gray-divider);
+}
+
+.menu-item {
+  background: transparent;
+  border: none;
+  padding: 3px 0;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.menu-item:hover {
+  opacity: 0.85;
+}
+
+.menu-item-header {
+  color: #434343;
+}
+
+.menu-item-primary {
+  color: var(--teal);
+}
+
+.menu-item-danger {
+  color: var(--danger);
+}
+
+/* Phones & tablets */
+@media (max-width: 1024px) {
+  .menu-dropdown {
+    position: fixed;
+    bottom: 72px;
+    right: 16px;
+    top: auto;
+    z-index: 3000;
+  }
+
+  .menu-card {
+    width: 220px;
+  }
+
+  .menu-arrow {
+    display: none;
+  }
+
+  .menu-item {
+    font-size: 15px;
+  }
+
+  .menu-item-header {
+    font-size: 15px;
+  }
+}
+
+/* Tablets */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .menu-card {
+    width: 260px;
+    padding: 14px 24px;
+    gap: 10px;
+  }
+
+  .menu-item,
+  .menu-item-header {
+    font-size: 17px;
+  }
+
+  .menu-divider {
+    margin: 4px 0;
+  }
+}

@@ -1,0 +1,159 @@
+.future-section {
+  width: 100%;
+  max-width: 1165px;
+  margin: 0 auto 2.5rem;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.future-header {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+
+.future-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+.future-subtitle {
+  margin: 0;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+.future-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.future-card {
+  border: none;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  transition: transform 0.18s ease, box-shadow 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.future-card:focus-visible {
+  outline: 2px solid rgba(0, 153, 164, 0.7);
+  outline-offset: 3px;
+}
+
+.future-image-wrap {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+  border-bottom-left-radius: 0.2rem;
+  border-bottom-right-radius: 0.2rem;
+  overflow: hidden;
+}
+
+.future-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.22s ease;
+}
+
+.future-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(15, 23, 42, 0.2),
+    rgba(0, 153, 164, 0.35)
+  );
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.future-text {
+  padding: 0 0.25rem 0.25rem;
+  margin: 0 0.25rem 0.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.future-city {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+.future-country {
+  font-size: 16px;
+  color: #9ca3af;
+  margin: 0;
+}
+
+/* Hover state */
+.future-card:hover .future-image {
+  transform: scale(1.04);
+}
+
+.future-card:hover .future-image-overlay {
+  opacity: 1;
+}
+
+.future-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .future-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .future-title {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .future-subtitle {
+    display: none;
+  }
+
+  .future-section {
+    padding: 0 0.75rem;
+  }
+
+  .future-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .future-image-wrap {
+    height: 200px;
+  }
+
+  .future-city {
+    font-size: 18px;
+  }
+
+  .future-country {
+    font-size: 14px;
+  }
+}

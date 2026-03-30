@@ -1,0 +1,331 @@
+.filters-section {
+  position: relative;
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.filters-overlay {
+  position: fixed;
+  inset: 0;
+  background: transparent;
+  z-index: 25;
+}
+
+.filters-inner {
+  width: 95%;
+  max-width: 1400px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #374151;
+  position: relative;
+  z-index: 30;
+}
+
+.filters-left {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.filters-right {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* PILL BUTTONS */
+
+.filter-pill-wrapper {
+  position: relative;
+}
+
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.filter-pill--active {
+  border-color: #008c95;
+  box-shadow: 0 0 0 1px rgba(0, 140, 149, 0.08),
+    0 10px 25px rgba(15, 23, 42, 0.12);
+}
+
+.filters-pill-filters {
+  font-weight: 500;
+}
+
+.filter-pill-icon {
+  font-size: 0.9rem;
+}
+
+.filter-pill-text {
+  white-space: nowrap;
+}
+
+/* POPOVERS */
+
+.filter-popover {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 0;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+  padding: 16px 18px;
+  min-width: 280px;
+  z-index: 40;
+}
+
+.filter-popover--price {
+  width: 340px;
+}
+
+.filter-popover--place {
+  width: 320px;
+}
+
+.filter-popover--filters {
+  right: 0;
+  left: auto;
+  width: 360px;
+}
+
+.filter-popover-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 14px;
+}
+
+.filter-popover-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.filter-popover-subtitle {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+/* PRICE CONTENT */
+
+.filter-price-inputs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.filter-input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.filter-input-group label {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.filter-input-wrapper {
+  display: flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  padding: 6px 10px;
+  background: #f9fafb;
+}
+
+.filter-input-prefix {
+  margin-right: 4px;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.filter-input-wrapper input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 0.85rem;
+}
+
+.filter-price-separator {
+  margin-top: 22px;
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: #9ca3af;
+}
+
+/* PLACE TYPE CHIPS */
+
+.filter-place-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.place-chip {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.place-chip--active {
+  border-color: #008c95;
+  background: rgba(0, 140, 149, 0.08);
+  color: #036672;
+  font-weight: 500;
+}
+
+/* FILTER COUNTERS */
+
+.filter-counter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.filter-counter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.filter-counter-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-counter-label {
+  font-size: 0.9rem;
+}
+
+.filter-counter-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-counter-controls button {
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.filter-counter-controls span {
+  min-width: 20px;
+  text-align: center;
+}
+
+/* POPOVER FOOTER */
+
+.filter-popover-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.filter-link-button {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #4b5563;
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.filter-primary-button {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #008c95;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.filter-popover--sort {
+  right: 0;
+  left: auto;
+  min-width: 260px;
+}
+
+/* Phones */
+/* Phones */
+@media (max-width: 640px) {
+  .filters-inner {
+    width: 100%;
+    padding: 8px 16px 4px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    overflow-x: visible;
+    white-space: nowrap;
+  }
+
+  .filters-left,
+  .filters-right {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .filters-right {
+    margin-left: auto;
+  }
+
+  .filter-popover {
+    position: fixed;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    width: calc(100% - 80px);
+    max-width: 360px;
+    max-height: calc(100vh - 120px);
+    overflow-y: auto;
+    z-index: 40;
+  }
+
+  .filter-popover--price,
+  .filter-popover--place,
+  .filter-popover--filters,
+  .filter-popover--sort {
+    width: 100%;
+  }
+
+  .filters-pill-filters {
+    display: none;
+  }
+}

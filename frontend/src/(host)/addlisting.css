@@ -1,0 +1,20 @@
+.listingContainer {
+  height: auto;
+  background-color: #f5f5f5;
+  padding-top: 62px;
+}
+
+.picBut {
+  height: 300px;
+  width: 300px;
+  border: 2px #000000;
+  text-align: center;
+  justify-content: center;
+  background-color: aqua; /* Change later */
+  border-radius: 5px;
+}
+
+#smallPic {
+     height: 100px;
+  width: 100px;
+}

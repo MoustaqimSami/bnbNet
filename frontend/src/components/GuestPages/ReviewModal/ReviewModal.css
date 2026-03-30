@@ -1,0 +1,32 @@
+.review-stars-row {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 0 12px;
+  padding: 0 6px;
+}
+
+.review-star-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px 0;
+  transition: background 0.15s ease;
+}
+
+.review-star-icon {
+  font-size: 28px;
+  color: #d1d5db;
+  transition: color 0.15s ease, transform 0.08s ease;
+}
+
+.review-star-btn--active .review-star-icon,
+.review-star-btn:hover .review-star-icon {
+  color: #00a8a8;
+  transform: scale(1.1);
+}

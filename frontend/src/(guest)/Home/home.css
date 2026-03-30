@@ -1,0 +1,283 @@
+html,
+body {
+  scroll-behavior: smooth;
+  background: whitesmoke;
+}
+
+.body-container {
+  background: whitesmoke;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-container {
+  flex: 1;
+  max-width: 1500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.search-results-wrapper {
+  width: 100%;
+  max-width: 1500px;
+  margin-top: 12px;
+
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.search-listing-row {
+  padding: 0 0;
+}
+
+.search-listing-divider {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 6px 0;
+}
+
+/* PAGINATION */
+
+.search-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.search-page-button {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease,
+    transform 0.08s ease;
+}
+
+.search-page-button:hover:not(:disabled) {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+  transform: translateY(-1px);
+}
+
+.search-page-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.search-page-info {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+/* END OF RESULTS / EMPTY STATE */
+
+.search-end-of-results {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.search-empty-state {
+  margin-top: 24px;
+  padding: 24px 16px;
+  border-radius: 16px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+.search-empty-state h2 {
+  margin-bottom: 4px;
+  font-size: 1.1rem;
+}
+
+.search-empty-state p {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.home-hero-shell {
+  width: 100%;
+  max-width: 1300px;
+  padding: 3rem 0 1rem;
+  max-height: 600px;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.5s ease, transform 0.5s ease, max-height 0.65s ease;
+}
+
+.home--search-mode .home-hero-shell {
+  opacity: 0;
+  transform: translateY(-10px);
+  max-height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.home-searchbar-shell {
+  max-width: 1200px;
+  width: 100%;
+  border-radius: 55px;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin-top: 15px;
+  transition: margin 0.3s ease, padding 0.3s ease, top 0.3s ease;
+  z-index: 20;
+}
+
+.home--search-mode .home-searchbar-shell {
+  position: sticky;
+  top: 0;
+}
+
+.home-results-shell {
+  width: 100%;
+  max-width: 1400px;
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 0.3s ease 0.05s, transform 0.3s ease 0.05s;
+}
+
+.home--search-mode .home-results-shell {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+@media (max-width: 768px) {
+  .home-hero-shell {
+    padding: 2rem 1rem 0.5rem;
+  }
+
+  .home-searchbar-shell {
+    padding: 0 0.75rem;
+  }
+
+  .home--search-mode .home-searchbar-shell {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .home-results-shell {
+    padding: 0 0.75rem 1.5rem;
+  }
+}
+
+.home-future-shell {
+  width: 100%;
+  max-width: 1165px;
+  margin: 0 auto 1rem;
+  opacity: 1;
+  transform: translateY(0);
+  max-height: none;
+  transition: opacity 0.3s ease, transform 0.3s ease, max-height 0.35s ease;
+}
+
+.home--search-mode .home-future-shell {
+  opacity: 0;
+  transform: translateY(-8px);
+  max-height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.home-popular-shell {
+  width: 100%;
+  max-width: 1165px;
+  margin: 0 auto;
+  opacity: 1;
+  transform: translateY(0);
+  max-height: none;
+  transition: opacity 0.3s ease, transform 0.3s ease, max-height 0.35s ease;
+}
+
+.home--search-mode .home-popular-shell {
+  opacity: 0;
+  transform: translateY(-8px);
+  max-height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* tablets */
+@media (min-width: 641px) and (max-width: 1040px) {
+  section.popular-section {
+    padding-bottom: 100px;
+  }
+
+  section.searchbar-section {
+    margin-top: 0;
+  }
+
+  .home-container {
+    padding: 0 0px;
+  }
+
+  .home-hero-shell {
+    padding: 3rem 2rem 1rem;
+  }
+
+  .home-searchbar-shell {
+    padding: 0 2rem;
+  }
+
+  .home-future-shell,
+  .home-popular-shell,
+  .home-results-shell {
+    padding: 0 2rem;
+  }
+
+  .search-results-wrapper {
+    padding-bottom: 120px;
+  }
+}
+
+/* Phones */
+@media (max-width: 640px) {
+  section.popular-section {
+    padding-bottom: 80px;
+  }
+
+  .search-results-wrapper {
+    padding-bottom: 80px;
+  }
+
+  .search-pagination {
+    margin-top: 16px;
+  }
+
+  .home-hero-shell {
+    display: none;
+    max-height: 0;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  .home-searchbar-shell {
+    padding: 0 16px;
+    margin-top: 16px;
+  }
+
+  .home-future-shell {
+    padding: 0 16px;
+    margin-top: 16px;
+  }
+
+  .home-results-shell {
+    padding: 0 16px 16px;
+  }
+}
